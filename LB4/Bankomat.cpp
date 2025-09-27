@@ -140,20 +140,9 @@ int Bankomat::downloadMoney(int summa, string format)
 
 Bankomat Bankomat::operator+(int summAdd)
 {   
-    cout << "Завантажено " << summAdd << endl;
+    cout << "Завантажено у " << identNumber << " банкомат " << summAdd << endl;
     summNow = summNow + summAdd;
     return Bankomat();
-}
-
-Bankomat Bankomat::operator+(Bankomat b1)
-{
-    Bankomat tmp;
-    cout << "Завантаження грошей у банкомат." << endl;
-    tmp.identNumber = this->identNumber + b1.identNumber;
-    tmp.summNow = this->summNow + b1.summNow;
-    tmp.maxInDay = this->maxInDay + b1.maxInDay;
-    tmp.minInDay = this->minInDay + b1.maxInDay;
-    return tmp;
 }
 
 
@@ -172,7 +161,6 @@ int Bankomat::whitdrawMoney(int summa)
 
 int Bankomat::withdrawMoney(int summa, string format)
 {
-    cout << "Зняття готівки." << endl;
     while (summa > maxInDay || summa < minInDay || (summa % 10 != 0 && summa % 1000 != 0) || summa > summNow) {
         cout << "Значення яке ви хочете зняти не підходить, введіть інше: ";
         cin >> summa;
@@ -185,35 +173,23 @@ int Bankomat::withdrawMoney(int summa, string format)
 
 Bankomat Bankomat::operator-(int summWithdraw)
 {
-    while (summWithdraw > maxInDay || summWithdraw < minInDay || (summWithdraw % 10 != 0 && summWithdraw % 1000 != 0) || summWithdraw > summNow) {
+    while (summWithdraw > maxInDay || summWithdraw < minInDay || 
+        (summWithdraw % 10 != 0 && summWithdraw % 1000 != 0) 
+        || summWithdraw > summNow) {
         cout << "Значення яке ви хочете зняти не підходить, введіть інше: ";
         cin >> summWithdraw;
     }
-    cout << "Знято " << summWithdraw << endl;
+    cout << "Знято з " << identNumber << " банкомату " << summWithdraw << endl;
     summNow = summNow - summWithdraw;
     return Bankomat();
 }
 
-Bankomat Bankomat::operator-(Bankomat b1)
-{
-    Bankomat tmp;
-    cout << "Зняття готівки." << endl;
-    while (b1.summNow > this->maxInDay || b1.summNow < this->minInDay || (b1.summNow % 10 != 0 && b1.summNow % 1000 != 0) || b1.summNow > this->summNow) {
-        cout << "Значення яке ви хочете зняти не підходить, введіть інше: ";
-        cin >> b1.summNow;
-    }
-    tmp.identNumber = this->identNumber + b1.identNumber;
-    tmp.summNow = this->summNow - b1.summNow;
-    tmp.maxInDay = this->maxInDay - b1.maxInDay;
-    tmp.minInDay = this->minInDay - b1.minInDay;
-    return tmp;
-}
 
 string Bankomat::toString()
 {
     string tmp;
     tmp = to_string(summNow);
-    cout << "Сума грошей, що залишилася у банкоматі: " << tmp << endl;
+    cout << "Сума грошей, що залишилася у " << this->identNumber << " банкоматі: " << tmp << endl;
     cout << endl;
 
     return tmp;

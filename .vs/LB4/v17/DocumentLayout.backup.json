@@ -32,22 +32,9 @@
               "RelativeDocumentMoniker": "LB4\\Handler.cpp",
               "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB4\\LB4\\Handler.cpp",
               "RelativeToolTip": "LB4\\Handler.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-09-25T08:35:53.372Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Bankomat.h",
-              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB4\\LB4\\Bankomat.h",
-              "RelativeDocumentMoniker": "LB4\\Bankomat.h",
-              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB4\\LB4\\Bankomat.h",
-              "RelativeToolTip": "LB4\\Bankomat.h",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-09-25T08:36:12.263Z",
               "EditorCaption": ""
             },
             {
@@ -58,9 +45,22 @@
               "RelativeDocumentMoniker": "LB4\\Bankomat.cpp",
               "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB4\\LB4\\Bankomat.cpp",
               "RelativeToolTip": "LB4\\Bankomat.cpp",
-              "ViewState": "AgIAAHIAAAAAAAAAAAAAALoAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAALQAAAAAAAAAAAAAAL8AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-09-25T08:38:46.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bankomat.h",
+              "DocumentMoniker": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB4\\LB4\\Bankomat.h",
+              "RelativeDocumentMoniker": "LB4\\Bankomat.h",
+              "ToolTip": "D:\\\u041D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\\u041E\u041E\u041F\\\u041B\u0430\u0431\u0438 \u043A\u043E\u0434\\LB4\\LB4\\Bankomat.h",
+              "RelativeToolTip": "LB4\\Bankomat.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-25T08:36:12.263Z",
               "EditorCaption": ""
             },
             {

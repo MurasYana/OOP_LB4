@@ -21,13 +21,11 @@ public:
 	void read();   // метод зчитування даних об'єкта з клавіатури
 	void display();   //виведення на екран полів об'єкта
 	int downloadMoney(int summa);
-	int downloadMoney(int summa, string format);   //формат суми(грн , долари).
-	Bankomat operator+(int summAdd);	//завантаження грошей у банкомат, з вказанням суми
-	Bankomat operator+(Bankomat b1);
+	int downloadMoney(int summa, string format);
+	int withdrawMoney(int summa, string format);                        //формат суми(грн , долари).
+	Bankomat operator+(int summAdd);	                         //завантаження грошей у банкомат, з вказанням суми
 	int whitdrawMoney(int summa);
-	int withdrawMoney(int summa, string format);
 	Bankomat operator-(int summWithdraw);   //Зняття грошей з банкомату, з вказанням суми зняття у дужках
-	Bankomat operator-(Bankomat b1);
 	string toString();   //Виведення на екран суми що залишилася з перетворення у string
 
 	//mono
